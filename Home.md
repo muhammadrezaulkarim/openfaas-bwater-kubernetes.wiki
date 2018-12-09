@@ -52,6 +52,7 @@ AWS EBS volume type. This can be gp2 for General Purpose SSD, io1 for Provisione
 ......................................................................................................
 
 command to create another volume:
+
 creates a new Provisioned IOPS (SSD) volume with 1000 provisioned IOPS from a snapshot in the Availability Zone us-east-1a.
 
 
