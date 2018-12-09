@@ -17,6 +17,8 @@ gcloud compute disks create --size=200GB --zone=us-central1-a gce-bwater-zookeep
 
 Amazon AWS cli commands to create persistent volume:
 .......................................................................................................
+
+
 one command for each awsElasticBlockStore volume-id . Please see the file aws-volume.yaml)
 
 command to create a volume:
