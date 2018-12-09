@@ -21,6 +21,7 @@ Amazon AWS cli commands to create persistent volume:
 
 one command for each awsElasticBlockStore volume-id . Please see the file aws-volume.yaml)
 
+.......................................................................................................
 command to create a volume:
 
 The example command creates an 80 GiB General Purpose (SSD) volume in the Availability Zone us-east-1a.
@@ -47,6 +48,7 @@ Output:
 
 AWS EBS volume type. This can be gp2 for General Purpose SSD, io1 for Provisioned IOPS SSD, st1 for Throughput Optimized HDD, sc1 for Cold HDD, or standard for Magnetic volumes.
 
+......................................................................................................
 command to create another volume:
 creates a new Provisioned IOPS (SSD) volume with 1000 provisioned IOPS from a snapshot in the Availability Zone us-east-1a.
 
